@@ -8,6 +8,8 @@ shows which other casinos they use and checks them against Tether's blacklist.
 
 **Dashboard:** https://dune.com/sunrisezy/walletscope
 
+<img width="1402" height="1178" alt="dune_dashboard" src="https://github.com/user-attachments/assets/f59753bf-4c64-41ec-8a86-0978a1da7428" />
+
 ## Key findings (December 2026)
 
 - About 2-3k unique players withdraw every day, usually $10-30M in total, with no weekend drop.
